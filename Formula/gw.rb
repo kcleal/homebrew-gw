@@ -14,7 +14,7 @@ class Gw < Formula
   on_linux do
     depends_on "freetype"
     depends_on "mesa"
-    depends_on "util-linux"   # libuuid
+    depends_on "util-linux" # libuuid
     depends_on "wayland"
   end
 
