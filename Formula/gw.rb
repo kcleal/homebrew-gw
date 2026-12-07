@@ -1,8 +1,8 @@
 class Gw < Formula
   desc "Browser for genomic sequencing data and variants"
   homepage "https://github.com/kcleal/gw"
-  url "https://github.com/kcleal/gw/archive/refs/tags/v1.2.6.tar.gz"
-  sha256 "4ab7afc7c8785f956e9ee32c984a5f69c4671d3025d53493a5cd9e295701dad0"
+  url "https://github.com/kcleal/gw/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "4f7d2e298d5da168a05f3d9a1c14437f0ac886df87fde7f7a26ea9cfee1d306a"
   license "MIT"
   depends_on "fontconfig"
   depends_on "glfw"
