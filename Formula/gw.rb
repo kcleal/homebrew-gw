@@ -8,9 +8,13 @@ class Gw < Formula
   depends_on "glfw"
   depends_on "htslib"
   depends_on "icu4c"
-  depends_on "wget"
   depends_on "zlib"
+  uses_from_macos "curl"
+  uses_from_macos "ncurses"
   on_linux do
+    depends_on "freetype"
+    depends_on "mesa"
+    depends_on "util-linux"   # libuuid
     depends_on "wayland"
   end
 
