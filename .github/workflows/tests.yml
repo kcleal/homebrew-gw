@@ -8,8 +8,14 @@ jobs:
   test-bot:
     strategy:
       matrix:
-        os: [ubuntu-22.04, macos-15-intel, macos-14]
+        os: [macos-15-intel, macos-14]
+        include:
+          - os: ubuntu-latest
+            container:
+              image: ghcr.io/homebrew/brew:main
+              options: --privileged
     runs-on: ${{ matrix.os }}
+    container: ${{ fromJSON(toJSON(matrix.container)) }}
     steps:
       - name: "Set up Homebrew"
         id: set-up-homebrew
